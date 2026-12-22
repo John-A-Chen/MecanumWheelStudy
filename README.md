@@ -43,6 +43,10 @@ Robotics should be something everyone can participate in—not something limited
 
 ---
 
+## Design loop
+
+![From geometry to printed part and back](images/design-loop.svg)
+
 ## Features  
 - Parametric CAD (solid modelled from scratch)  
 - Roller housings with adjustable tolerances  
